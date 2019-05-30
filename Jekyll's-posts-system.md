@@ -7,19 +7,19 @@ The process of post creation is quick and simple.
 
 2. The post's content must be preceded by Front Matter, This will assign the post a layout, title, date, category, and permalink, as this Front Matter is written in YAML, it must be wrapped in "---" so Jekyll will know it doesn't form part of the text written in markdown e.g:
 
- ---
-layout: post
-title:  "Title"
-date:   yyyy-mm-dd
-categories: post
-permalink: /:categories/:day/:month
----
+`---`<br>
+`layout: post` <br>
+**`title:  "Title"` <br>**
+**`date:   yyyy-mm-dd` <br>**
+`categories: post` <br>
+`permalink: /:categories/:day/:month` <br>
+`---`<br>
 note that in this case, the layout, categories and permalink fields should not change between posts
 
 3. After the Front Matter data is set, all that's left is to write the content of the post in Markdown e.g:
 
-#title
-###subtitle
+`#title`<br>
+`###subtitle`<br>
 this is the content of the post and will appear below the title and the subtitle
 
 For extra ease of use, I've created a base file that can be used to create new posts, you can download it from here:
