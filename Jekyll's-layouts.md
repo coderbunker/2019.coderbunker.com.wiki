@@ -4,11 +4,11 @@ Before we begin, let's define what layouts are: Layouts are pre-defined pieces o
 ## How to use an existing layout:
 each page included in the website is preceded by information written in YAML referred to as Front Matter. This data is read by Jekyll and used to assign a layout to said page:
 <br>
-\-  -  - <br>
-**layout: home** <br>
-date: 2019-05-19 <br>
-category: post <br>
-\-  -  -  <br>
+`--- `<br>
+**`layout: home`** <br>
+`date: 2019-05-19` <br>
+`category: post` <br>
+`--- ` <br>
 
 Written in bold we can find the Front Matter that designates what layout should be applied to the current page.
 In this case, there should be a home layout in the _layouts/ folder. This page will automatically use whatever's included in the _layouts/home.html file
