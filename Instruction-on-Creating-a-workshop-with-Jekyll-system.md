@@ -35,7 +35,7 @@ note that in this case, the layout, categories and permalink fields should not c
 this is the content of the post and will appear below the title and the subtitle
 
 For extra ease of use, I've created a base file that can be used to create new posts, you can download it from here:
-https://drive.google.com/open?id=1ypabdzafu_tOIjhzilX10w3C_AMCrCHv
+https://drive.google.com/file/d/1rEWbGCf9OZhCT4QoV9G2K6vv7crH5fVR/view?usp=sharing
 
 ### Upload Poster
 
